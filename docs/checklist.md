@@ -8,7 +8,7 @@
 
 Praktikaaruandes kirjeldab tudeng tervikkogemust ning kogemuse omandamise konteksti, analüüsib kogemust ning seniseid õpinguid praktikakogemuse valguses.
 
-Praktikaaruande põhiosa maht on **15 lk** ning sisaldab kõiki teemasid, mis on välja toodud soovituslikus sisukorras [aruanne.md](aruanne.md)
+Praktikaaruande põhiosa maht on **15 lk** ning sisaldab kõiki teemasid, mis on välja toodud soovituslikus sisukorras [sisukord.md](sisukord.md).
 
 Praktikaaruanne ei pea täpselt ja sõnasõnalt järgima soovituslikku sisukorda, kuid aruanne peab sisaldama kõiki soovituslikus sisukorras väljatoodud osi.
 
@@ -45,7 +45,7 @@ Lihtmenetluse korral tuleks lühidalt kirjeldada kogu senist erialast töökogem
 
 ## 3. Praktikaaruande vormistus
 
-Praktikaaruande vormistus järgib lõputööle seatud nõudeid. Lõputöö mall koos juhendiga on leitav: [loputoo-juhend]()
+Praktikaaruande vormistus järgib lõputööle seatud nõudeid. Lõputöö mall koos juhendiga on leitav: [vormistusjuhend.md](vormistusjuhend.md).
 
 Praktikaaruanne järgib lõputööle kehtestatud nõudeid muuhulgas seetõttu, et saaksite enne lõputöö koostamist ühe täiendava kogemuse akadeemilise kirjatüki koostamisel. Hiljem (või paralleelselt) lõputöö koostamisel võib see kordades aega kokku hoida, kui teate nõudeid kohe algusest peale. Lõputöö stiili-, vormistus- ja ülesehitusnõuete järgmine võimaldab ka praktikaaruande hindajatel puudustele ja nõrkustele tähelepanu pöörata, et tudeng saaks lõputöö koostamisel samu vigu vältida.
 
