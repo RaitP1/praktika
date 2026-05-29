@@ -1,0 +1,30 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.dvi
+
+# NOTE: PDFs are intentionally tracked (final report + reference docs).
+# To ignore the compiled report instead, add: /main.pdf
+
+# Editor / Office lock files
+.~lock.*
+~$*
+
+# macOS
+.DS_Store
