@@ -57,24 +57,10 @@
 \addcontentsline{toc}{chapter}{\referencesTitle} % adds a new chapter entry labeled "Kasutatud kirjandus" to TOC
 \printbibliography[title=\referencesTitle] % The command pulls from the .bib file and and formats the output
 
-\pagebreak
-\phantomsection
-\appendix % This command signals that the following sections will be appendices.
-
-% \addcontentsline{toc}{chapter}{Appendices}
-% \chapter*{Appendices}
-\renewcommand{\thechapter}{\arabic{chapter}} % This command redefines how chapter numbers are displayed.
-
-% Licence
-% Footnote for a licence
-% This command adds an entry to the table of contents (TOC).
-\addcontentsline{toc}{chapter}{\appendixTitle~1 -- \licenceTitle}\label{chapter:licence}
-
-% This is the title of the licence section, which is being displayed as a chapter heading and it adds a footnote at the end of the chapter title
-{\let\clearpage\relax\chapter*{\appendixTitle~1 -- \licenceTitle\footnote{\licenceFootnote}}}
-\input{misc/licence.tex} % This command imports the content from an external file
-
-% Other appendices
-\input{appendices/appendices_main.tex}
+% Lisad (optional for a praktikaaruanne — there is no lihtlitsents/licence here).
+% To add appendices later, restore the \appendix block and \input your lisa files:
+%   \pagebreak \phantomsection \appendix
+%   \renewcommand{\thechapter}{\arabic{chapter}}
+%   \input{appendices/appendices_main.tex}
 
 \end{document}

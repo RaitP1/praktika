@@ -4,24 +4,7 @@
 \setcounter{page}{\abstractPageNumber} % Sets the current page number to 2.
 \fontsize{12}{0} % This changes the font size to 12pt. The second number (0) usually specifies the line spacing, but here it is set to 0, which will be the default spacing.
 
-\chapter*{\centerline{\authorDeclarationTitle}}\label{chapter:declaration} % This creates an unnumbered chapter titled "Autorideklaratsioon" and centers the text. The \label{chapter:declaration} creates a reference label for this chapter.
-\input{misc/authordeclaration.tex} % This inserts the content from the authordeclaration.tex file located in the misc folder.
-\pagebreak % To move to the next page.
-
-\chapter*{\centerline{\abstactTitle}}\label{chapter:abstract}
-\ifthenelse{\equal{\lang}{ENG}}
-    {\input{misc/abstract-english.tex}}
-    {\input{misc/abstract-estonian.tex}}
-\pagebreak
-
-\chapter*{\begin{center}
-    {\secondAbstractTitle}\\[12pt] % Adds a 12pt space below \secondAbstractTitle
-    \abstractThesisTitle
-\end{center}}\label{chapter:abstract-english}
-\ifthenelse{\equal{\lang}{ENG}}
-    {\input{misc/abstract-estonian.tex}}
-    {\input{misc/abstract-english.tex}}
-\pagebreak
+% Praktikaaruanne: no autorideklaratsioon and no annotatsioon/abstract — these are lõputöö-only parts (docs/sisukord.md).
 
 \chapter*{\centerline{\listOfTermsTitle}}\label{chapter:terms}
 \input{misc/terms_abbreviations.tex}

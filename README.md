@@ -1,3 +1,9 @@
+IAAB/IADB Taltech Internship Report Creator
+
+This is based on the https://overleaf.cs.taltech.ee/ template. 
+
+Versioning is highly reccomended.
+
 https://taltech.ee/infotehnoloogia-teaduskond/praktika/itcollege
 
 https://oigusaktid.taltech.ee/oppekavade-iaab-iadb-ivsb-praktika-juhend/
