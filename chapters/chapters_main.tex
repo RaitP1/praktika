@@ -1,30 +1,23 @@
 \zlabel{firstpagetocount}       % DO NOT REMOVE! Used for counting number of pages of main text
 
-% Part Labels Explanation:
-% Labels in the form \label{chapter:<part_name>} are used to categorize chapters into specific parts of the thesis structure.
-% These labels are essential for calculating the ratio of text dedicated to different thesis sections (e.g., Introduction, Methodology, Results, Discussion, Summary).
-% Allowed labels:
-% - chapter:introduction -> Introduction (<10% of the text).
-% - chapter:method       -> Methodology (<20% of the text).
-% - chapter:results      -> Results (30–40% of the text).
-% - chapter:discussion   -> Analysis, Discussion, and Conclusions (30–40% of the text).
-% - chapter:summary      -> Summary (<0.5 pages).
-% How to use: Add a \label{chapter:<part_name>} for each chapter to indicate its part. 
-% These labels ensure consistency and allow automated tests to validate the thesis structure.
+% Praktikaaruande põhiosa peatükid soovitusliku sisukorra järjekorras (docs/sisukord.md).
+% Struktuur on ette antud — sisu kirjutatakse iga peatüki oma faili (Stage 6).
+% Peatükkide pealkirju ja järjekorda ei muudeta; kõik soovituslikus sisukorras
+% nõutud osad peavad alles jääma.
 
-\chapter{Introduction}\label{chapter:introduction} % This command creates a numbered chapter titled "Sissejuhatus" (Estonian for "Introduction"). The \label{chapter:introduction} assigns a label to the chapter, allowing you to reference it later (e.g., \ref{chapter:introduction}).
-\input{chapters/introduction} %  This command inserts the content from the file introduction.tex located in the chapters folder.
+\chapter{Sissejuhatus}\label{chapter:sissejuhatus}
+\input{chapters/sissejuhatus.tex}
 
-\chapter{First Chapter}\label{chapter:method}
-\input{chapters/first_chapter.tex}
+\chapter{Praktikaorganisatsiooni ja -positsiooni üldkirjeldus}\label{chapter:uldkirjeldus}
+\input{chapters/uldkirjeldus.tex}
 
-\chapter{Second Chapter}\label{chapter:results}
-\input{chapters/second_chapter.tex}
+\chapter{Praktikakogemuse kirjeldus}\label{chapter:kogemuse-kirjeldus}
+\input{chapters/kogemuse_kirjeldus.tex}
 
-\chapter{Third Chapter}\label{chapter:discussion}
-\input{chapters/third_chapter.tex}
+\chapter{Praktikakogemuse analüüs}\label{chapter:kogemuse-analuus}
+\input{chapters/kogemuse_analuus.tex}
 
-\chapter{Summary}\label{chapter:summary} 
-\input{chapters/summary.tex}
+\chapter{Kokkuvõte}\label{chapter:kokkuvote}
+\input{chapters/kokkuvote.tex}
 
 \zlabel{lastpagetocount}        % DO NOT REMOVE! Used for counting number of pages of main text

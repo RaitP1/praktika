@@ -30,13 +30,13 @@ For each subject (fixed or chosen): confirm the author **passed** it. If any is 
 
 ## Write the resolved facts into config.tex
 
-Edit only the block **above** the `DO NOT EDIT BELOW THIS LINE` marker in `config/config.tex`. Set `\authorName`, `\studentcode`, and `\lang` (`EST` or `ENG`) — strip the `[...]` placeholders. Add the resolved eeldusained as a new command, alternatives collapsed to the one taken:
+The commands already exist in `config/config.tex` as marked `[placeholder]`s in the editable block **above** the `DO NOT EDIT BELOW THIS LINE` marker — **fill them, do not add new ones.** Replace the placeholder values for `\authorName`, `\studentcode`, `\lang` (`EST` or `ENG`), the report title (`\thesisTitleEst` and `\thesisTitleEng`), and `\eeldusained` — strip the `[...]` brackets. Collapse eeldusained alternatives to the one actually taken:
 
 ```latex
 \newcommand{\eeldusained}{ICA0001 Operatsioonisüsteemid ja nende haldamine, ITI0102 Programmeerimise algkursus, ...}
 ```
 
-This is **not optional** and **not only** in `profile.md` — the report's eligibility statement reads from `config.tex`.
+This is **not optional** and **not only** in `profile.md` — the report's eligibility statement and title page read from `config.tex`.
 
 ## `setup/profile.md` should record
 

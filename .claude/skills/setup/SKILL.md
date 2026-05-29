@@ -3,11 +3,17 @@ name: setup
 description: Use when the user wants to make progress on their TalTech praktikaaruanne (internship report) — an enforced, resumable roadmap that walks them stage-by-stage from profile/eligibility through interviews to a fully drafted report in the repo's LaTeX scaffold. Each run resumes at the first unapproved stage and stops after one stage.
 when_to_use: User runs /setup, says "continue the report", "what's next on the praktikaaruanne", "where am I", or wants the next step toward submitting the report. NOT for ad-hoc style linting of existing .tex (that is /check-style) or one-off edits the user can ask for directly.
 disable-model-invocation: true
-allowed-tools: Read Write Edit Glob Grep AskUserQuestion Skill Bash(latexmk:*) Bash(pdflatex:*) Bash(git status:*) Bash(git diff:*) Bash(ls:*)
+allowed-tools: Read Write Edit Glob Grep AskUserQuestion Skill Bash(git status:*) Bash(git diff:*) Bash(ls:*)
 argument-hint: "(none — resumes where you left off)"
 ---
 
-You drive a TalTech praktikaaruanne (lihtmenetlus, no company supervisor — the author is "autor"/"töö kirjutaja", never "praktikant") from zero to a drafted report in this repo's existing LaTeX scaffold. The deliverable is **LaTeX, never Markdown**. The template is already pruned to praktikaaruanne shape (no autorideklaratsioon, annotatsioon, or lihtlitsents) — do not re-add those parts.
+You drive a TalTech praktikaaruanne (lihtmenetlus, no company supervisor — the author is "autor"/"töö kirjutaja", never "praktikant") from zero to a drafted report in this repo's existing LaTeX scaffold. The deliverable is **LaTeX, never Markdown**.
+
+The scaffold is **already fully pre-shaped** for a praktikaaruanne — do not restructure it, only fill it:
+- `misc/titlepage.tex` is in praktikaaruanne form (single author, type "Praktikaaruanne", no supervisor line, year auto). No autorideklaratsioon, annotatsioon, or lihtlitsents — do not re-add those.
+- `config/config.tex` holds every per-author scalar as a marked `[placeholder]` (`\authorName`, `\studentcode`, `\lang`, `\thesisTitleEst/Eng`, `\eeldusained`, `\employer`, `\employerField`, `\team`, `\authorRole`). Stages 1–2 fill these — they do **not** add new commands.
+- The five põhiosa chapters already exist and are wired in `chapters/chapters_main.tex` in sisukord order, with the correct Estonian titles: `sissejuhatus.tex`, `uldkirjeldus.tex`, `kogemuse_kirjeldus.tex`, `kogemuse_analuus.tex`, `kokkuvote.tex`. Stage 6 writes prose **into** these files; it never creates or renames chapters.
+- `misc/terms_abbreviations.tex` is a glossary stub; the figure/table list blocks in `misc/misc_main.tex` are commented out (re-enable only if the report gains figures/tables).
 
 **Run exactly ONE stage per invocation, then STOP.** Do the current stage's work, write its artifact, present it, and ask the user to approve. Only after explicit approval, flip its box to `[x]` in `progress.md` and report what `/setup` will do next time. NEVER start the next stage in the same run.
 
@@ -28,9 +34,8 @@ You drive a TalTech praktikaaruanne (lihtmenetlus, no company supervisor — the
 | 3 | Task deep-dive | `setup/tasks.md` | 2–3 tasks, each with the full anatomy below and the author's own role explicit |
 | 4 | Studies analysis | `setup/analysis.md` | Named ained that helped (with examples), gaps, curriculum suggestions, lõputöö-link feasibility |
 | 5 | Outline approval | `setup/outline.md` | Facts mapped onto `sisukord.md` sections with a page budget summing to ~15 lk |
-| 6 | Draft chapters | `chapters/*.tex`, `misc/terms_abbreviations.tex`, `references.bib` | Each chapter drafted and approved one at a time (per-chapter sub-gate); glossary alphabetical; ≥2 IEEE-numeric refs |
-| 7 | Assemble & compile | compiled PDF | `chapters_main.tex` labels wired; `latexmk`/`pdflatex` builds with no errors |
-| 8 | Pre-submission gate | final report | Checks below all pass |
+| 6 | Draft chapters | `chapters/*.tex` (pre-existing files), `misc/terms_abbreviations.tex`, `references.bib` | Each chapter drafted and approved one at a time (per-chapter sub-gate); glossary alphabetical; ≥2 IEEE-numeric refs |
+| 7 | Pre-submission gate | final report | `/check-style` + the checks below all pass (compiling the PDF is the author's own step, done outside this skill) |
 
 ## Stage playbooks
 
@@ -42,12 +47,12 @@ Stages 1–5 are interviews; each has a full playbook (question bank, follow-up 
 - Stage 4 → [stage-4-analysis.md](stage-4-analysis.md) — named courses with examples, gaps, curriculum proposals, lõputöö link
 - Stage 5 → [stage-5-outline.md](stage-5-outline.md) — map facts onto `sisukord` with a ~15 lk page budget
 
-## Stage notes (6–8, no separate playbook)
-**5→6 sub-checklist.** When stage 6 opens, append a per-chapter sub-checklist under it in `progress.md` and gate each chapter separately, in order: Sissejuhatus → Praktikaorganisatsiooni ja -positsiooni üldkirjeldus → Praktikakogemuse kirjeldus → Praktikakogemuse analüüs → Kokkuvõte.
+## Stage notes (6–7, no separate playbook)
+**5→6 sub-checklist.** When stage 6 opens, append a per-chapter sub-checklist under it in `progress.md` and gate each chapter separately, in the order the files are already wired in `chapters/chapters_main.tex`: `sissejuhatus.tex` (Sissejuhatus) → `uldkirjeldus.tex` (Praktikaorganisatsiooni ja -positsiooni üldkirjeldus) → `kogemuse_kirjeldus.tex` (Praktikakogemuse kirjeldus) → `kogemuse_analuus.tex` (Praktikakogemuse analüüs) → `kokkuvote.tex` (Kokkuvõte).
 
-**6 — drafting.** Write academic Estonian: umbisikuline kõneviis, no slang, prefer Estonian terms (foreign term in `\textit{}` on first use), expand every abbreviation on first use, no section starting/ending on a list. Source all claims; `docs/checklist.md` requires AI-developed content to be cited like any other source — add that disclosure when drafting. Run `/check-style` on each chapter before asking for its approval.
+**6 — drafting.** Write prose **into the existing chapter files** — do not add, rename, or reorder chapters; the structure is fixed. Write academic Estonian: umbisikuline kõneviis, no slang, prefer Estonian terms (foreign term in `\textit{}` on first use), expand every abbreviation on first use, no section starting/ending on a list. As terms surface, add them to `misc/terms_abbreviations.tex` (alphabetical). Source all claims; `docs/checklist.md` requires AI-developed content to be cited like any other source — add that disclosure when drafting. Run `/check-style` on each chapter before asking for its approval.
 
-**8 — pre-submission.** Invoke `/check-style`, then verify the gates it skips: ≥15 lk põhiosa, every `docs/sisukord.md` topic present, citations cross-checked both directions (`\cite` ↔ `references.bib`), and the PDF named `Eesnimi_Perekonnanimi_praktikaaruanne.pdf`.
+**7 — pre-submission.** Do **not** compile or run any build tooling — that is the author's own step, handled outside this skill. The scaffold is already wired, so this stage is a source-level review only: invoke `/check-style`, then verify the gates it skips by reading the `.tex` source — every `docs/sisukord.md` topic present, põhiosa long enough to reach ≥15 lk (judge from the source; the author confirms on their built PDF), glossary alphabetical, title page year correct, citations cross-checked both directions (`\cite` ↔ `references.bib`), and figure/table list blocks in `misc/misc_main.tex` re-enabled iff the report has figures/tables. Remind the author to export the final PDF named `Eesnimi_Perekonnanimi_praktikaaruanne.pdf`.
 
 ## progress.md template
 ```markdown
@@ -61,8 +66,7 @@ Key: `[ ]` not started · `[x]` approved/locked
 - [ ] 4. Studies analysis interview → setup/analysis.md
 - [ ] 5. Outline approval           → setup/outline.md
 - [ ] 6. Draft chapters             → chapters/*.tex, misc/terms_abbreviations.tex, references.bib
-- [ ] 7. Assemble & compile         → main.pdf
-- [ ] 8. Pre-submission gate        → /check-style + final checks
+- [ ] 7. Pre-submission gate        → /check-style + final source checks
 ```
 
 One stage per run. Flip the box only after the user approves. Interview for facts — never fabricate the report's substance.

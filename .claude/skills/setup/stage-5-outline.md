@@ -19,6 +19,8 @@ Map the gathered facts onto these sections. Do **not** invent sections or drop r
 
 The deep-dive tasks dominate by design — each task is **1.5–2 lk**, so 2–3 tasks alone are ~4–6 lk inside the kirjeldus chapter. If the budget doesn't reflect that weighting, rebalance: context and analysis support the tasks, they don't outweigh them.
 
+These põhiosa sections already exist as wired chapter files (Stage 6 drafts into them, in this order): Sissejuhatus → `chapters/sissejuhatus.tex`; Üldkirjeldus → `chapters/uldkirjeldus.tex`; Kirjeldus → `chapters/kogemuse_kirjeldus.tex`; Analüüs → `chapters/kogemuse_analuus.tex`; Kokkuvõte → `chapters/kokkuvote.tex`. The outline assigns content to these files; it does not propose new chapters.
+
 ## How to build the outline
 
 1. For each section, list the bullet points it will cover, citing which `setup/*.md` fact each comes from. This proves the outline is grounded, not aspirational.

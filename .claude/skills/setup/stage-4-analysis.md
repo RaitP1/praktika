@@ -6,6 +6,14 @@ The committee explicitly wants **named courses with concrete examples**, not a g
 
 ## Ask the author
 
+**First, surface the course catalog.** Before asking which courses helped, point
+the author to `docs/eeldusained/` — it holds the ainekava for the prerequisite
+courses, and per [`docs/eeldusained/README.md`](../../../docs/eeldusained/README.md)
+they can add **any** other course that helped (incl. electives) by copying its
+ainekava from ÕIS into that folder. Offer this first: it jogs their memory about
+courses they'd otherwise forget and lets them cite a course's actual aims/outcomes
+rather than paraphrasing. Then run the questions below.
+
 **Courses that helped**
 - Which specific ained (by name/code) did you actually draw on during the tasks from Stage 3?
 - For each: *how* did it help — tie it to a concrete moment. ("ICA0005 taught me normalisation, which is why I spotted the redundant recomputation in the invoice task.")

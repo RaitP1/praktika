@@ -13,17 +13,16 @@ Gather the context that lets a reader understand *where* the practice happened �
 | `\team` — team/structure name | the per-period list (employer · environment · span) |
 | `\authorRole` — the author's title | tools, methods, prior path, initial expectations |
 
-Write the four commands into the **editable block above** the `DO NOT EDIT BELOW THIS LINE` marker in `config/config.tex` (the same block Stage 1 used), e.g.:
+These four commands already exist as marked `[placeholder]`s in the editable block (the same block Stage 1 filled) — **replace the placeholder values, do not add new commands**:
 
 ```latex
-% Praktika context — single-sourced, referenced in chapters
 \newcommand{\employer}{Example AS}
 \newcommand{\employerField}{finantstarkvara arendus}
 \newcommand{\team}{arvelduse backend-meeskond}
 \newcommand{\authorRole}{tarkvaraarendaja}
 ```
 
-If a value is genuinely not yet known, leave it as a clearly marked `[placeholder]` rather than guessing — the reconcile step in SKILL.md will flag it.
+If a value is genuinely not yet known, leave the `[placeholder]` in place rather than guessing — the reconcile step in SKILL.md will flag it.
 
 **Keep it proportional.** Context exists to frame the tasks, not to compete with them. The report's weight belongs on Stage 3 and Stage 4. A well-known employer needs only a sentence of introduction. If the author starts narrating company history, redirect: "What matters for the report is the context your tasks sat in — let's get the team and your role nailed down."
 
