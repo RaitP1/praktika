@@ -1,4 +1,5 @@
-% Praktikaaruande tiitelleht (lihtmenetlus): üks autor, juhendajat ei nimetata.
+% Praktikaaruande tiitelleht. Juhendaja näidatakse ainult tavamenetluse korral
+% (\menetlus=tavamenetlus); lihtmenetluse korral juhendajat ei nimetata.
 \ifthenelse{\equal{\lang}{ENG}}{
     % English title page
 \begin{titlepage}
@@ -22,6 +23,11 @@
 
     \vspace*{1.5 cm}
     \thesisTypeEng   \\ % Document type (Internship report)
+
+    \ifthenelse{\equal{\menetlus}{tavamenetlus}}{
+        \vspace*{1.5 cm}
+        Supervisor: \supervisor \\ % Company supervisor (tavamenetlus only)
+    }{}
     \end{center}
 
     \vfill % Pushes the city/year line to the bottom of the page
@@ -51,6 +57,11 @@
 
 \vspace*{1.5 cm}
 \thesisTypeEst   \\ % Document type (Praktikaaruanne)
+
+\ifthenelse{\equal{\menetlus}{tavamenetlus}}{
+    \vspace*{1.5 cm}
+    Juhendaja: \supervisor \\ % Ettevõttepoolne juhendaja (ainult tavamenetlus)
+}{}
 \end{center}
 
 \vfill % Pushes the city/year line to the bottom of the page

@@ -27,6 +27,13 @@ rather than paraphrasing. Then run the questions below.
 - Given those gaps, what would you change — course order, emphasis, methodology, added/dropped content?
 - Frame as a constructive proposal, not a complaint.
 
+**Practice-place suitability & supervisor (tavamenetlus only)**
+
+Per `docs/sisukord.md`, the analüüs chapter includes a "hinnang valitud praktikakoha sobivusele praktikaaine eesmärkide täitmiseks ja koostööle juhendajaga". The supervisor-collaboration half is covered **only under tavamenetlus** — for lihtmenetlus it is explicitly omitted, so skip this block entirely.
+
+- How well did the chosen practice place suit the praktikaaine's goals — did it give you the kind of work and growth the course intends?
+- How did the collaboration with your company supervisor (captured in Stage 2) go — guidance, feedback, autonomy you were given? Concrete, not "it was good."
+
 **Lõputöö linkage**
 - Could any of the Stage 3 tasks/projects grow into a lõputöö?
 - Has there been any conversation with the employer/a supervisor about that?
@@ -58,6 +65,7 @@ rather than paraphrasing. Then run the questions below.
 - [ ] Specific courses named, each with a concrete example tying it to the work (ideally to Stage 3 tasks)
 - [ ] Gaps identified concretely
 - [ ] At least one curriculum-change suggestion attempted (or a clear reason none applies)
+- [ ] (tavamenetlus) Practice-place suitability and supervisor-collaboration assessed concretely; (lihtmenetlus) skipped by design
 - [ ] Lõputöö-linkage feasibility assessed honestly, including any employer/supervisor conversation
 - [ ] Recorded in `setup/analysis.md`
 

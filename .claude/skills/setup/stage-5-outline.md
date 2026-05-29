@@ -17,6 +17,8 @@ Map the gathered facts onto these sections. Do **not** invent sections or drop r
 | Praktikakogemuse analüüs | Stage 4 | ~3–4 lk |
 | Kokkuvõte | synthesises the above | ~1 lk |
 
+The **Praktikakogemuse analüüs** section is menetlus-dependent: under **tavamenetlus** it includes a bullet assessing the practice-place suitability and collaboration with the supervisor (from Stage 4); under **lihtmenetlus** the supervisor part is omitted by design. Reflect this in the outline's analüüs bullets.
+
 The deep-dive tasks dominate by design — each task is **1.5–2 lk**, so 2–3 tasks alone are ~4–6 lk inside the kirjeldus chapter. If the budget doesn't reflect that weighting, rebalance: context and analysis support the tasks, they don't outweigh them.
 
 These põhiosa sections already exist as wired chapter files (Stage 6 drafts into them, in this order): Sissejuhatus → `chapters/sissejuhatus.tex`; Üldkirjeldus → `chapters/uldkirjeldus.tex`; Kirjeldus → `chapters/kogemuse_kirjeldus.tex`; Analüüs → `chapters/kogemuse_analuus.tex`; Kokkuvõte → `chapters/kokkuvote.tex`. The outline assigns content to these files; it does not propose new chapters.

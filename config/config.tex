@@ -1,11 +1,16 @@
 %x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % NOTE: PROCEED WITH CAUTION!
 %x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% This file is pre-shaped for a TalTech praktikaaruanne (lihtmenetlus):
-% single author, no supervisor, no autorideklaratsioon / annotatsioon / lihtlitsents.
+% This file is pre-shaped for a TalTech praktikaaruanne. It serves both menetlus
+% variants — set \menetlus below. No autorideklaratsioon / annotatsioon / lihtlitsents.
 % Fill in the placeholders below (remove the square brackets). The /setup skill
 % writes these from the interviews — do not invent values.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Menetlus: lihtmenetlus (no company supervisor; author is "autor"/"töö kirjutaja")
+% or tavamenetlus (supervised placement; supervisor named below, term "praktikant" ok).
+% Drives the title page supervisor line and the report's terminology (Stage 1).
+\newcommand{\menetlus}{lihtmenetlus} % lihtmenetlus | tavamenetlus
 
 \newcommand{\lang}{EST} % Report language: EST (default) or ENG.
                         % ENG on an Estonian curriculum needs prior curator approval
@@ -19,14 +24,15 @@
 \newcommand{\authorName}{[Ees- ja perekonnanimi]}
 \newcommand{\studentcode}{[Üliõpilaskood]}
 
-% Resolved eeldusained, alternatives collapsed to the one taken (Stage 1).
-\newcommand{\eeldusained}{[Eeldusained]}
-
 % Praktika context scalars — single-sourced, reused across chapters (Stage 2).
 \newcommand{\employer}{[Tööandja]}
 \newcommand{\employerField}{[Tegevusala]}
 \newcommand{\team}{[Meeskond]}
 \newcommand{\authorRole}{[Roll]}
+
+% Company supervisor — tavamenetlus only; printed on the title page (Stage 2).
+% For lihtmenetlus leave the placeholder, it is not rendered.
+\newcommand{\supervisor}{[Juhendaja]}
 
 % Year on the title page (defaults to the current year).
 \newcommand{\Year}{\the\year{}}

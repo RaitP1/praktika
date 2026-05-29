@@ -23,7 +23,7 @@ You lint the TalTech IT-faculty LaTeX internship report for formatting and acade
 - A section (chapter/section) starting or ending with an `itemize`/`enumerate`.
 - Heading ending in a period, or starting with a lowercase letter.
 - Leftover `TODO`/placeholder text, or stray double blank lines.
-- The word "praktikant" — lihtmenetlus wording is "autor" / "töö kirjutaja".
+- The word "praktikant" **only if `config/config.tex` has `\menetlus` set to `lihtmenetlus`** — lihtmenetlus wording is "autor" / "töö kirjutaja". For `tavamenetlus`, "praktikant" is acceptable — do not flag it.
 
 ## Judgment checks (flag only, no auto-fix)
 - Non-academic tone, slang, or colloquial expressions.

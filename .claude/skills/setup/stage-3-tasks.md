@@ -6,6 +6,9 @@ Capture **2–3 tasks**, each with the full anatomy below. Each task should late
 
 ## Task anatomy — ask in this order, per task
 
+**One dimension per message.** Do not present all eight at once — that produces a shallow info-dump. Ask dimension 1, wait for the answer, probe until it's concrete, then ask dimension 2, and so on. Walk the author through the anatomy one step at a time; the numbered list below is your sequence, not a questionnaire to hand over.
+
+
 1. **Lähteülesanne** — what was the *actual problem*? State it as a problem, not as the solution. ("Reports timed out for large accounts," not "I added caching.")
 2. **Alternatives weighed** — what other approaches were on the table? There is almost always more than one. If the author says "none," probe: what would the naive approach have been, and why was it rejected?
 3. **Why this approach** — the reasoning that selected the chosen path over the alternatives. This is where studies-knowledge shows; press for it.
@@ -45,6 +48,7 @@ If a task turns out to be something the author merely watched happen, it is a we
 - **Letting a task close on filler.** Thin answers → keep asking. A half-filled anatomy is not a passed dimension.
 - **Three shallow tasks over two deep ones.** Better to drop to two rich tasks than carry a third the author can't analyse. Quality over count.
 - **Team narrative.** If after probing the author's role is still "the team did it," the task is wrong for this purpose.
+- **Question-dump.** Listing all eight dimensions in one message. Ask one at a time — the author can only answer one well at a time.
 
 ## Done when
 
